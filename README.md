@@ -38,27 +38,40 @@
 
 ## 📌 Featured Projects
 
-<div align="center">
+### 🍰 OneCake — AI Agent Traffic Analytics
 
-[![OneCake](https://github-readme-stats.vercel.app/api/pin/?username=cryptomoon89&repo=onecake&theme=radical&hide_border=true)](https://github.com/cryptomoon89/onecake)
-[![Ruang Kerja](https://github-readme-stats.vercel.app/api/pin/?username=cryptomoon89&repo=ruang-kerja&theme=radical&hide_border=true)](https://github.com/cryptomoon89/ruang-kerja)
+<a href="https://cryptomoon89.github.io/onecake/"><img src="IMG/onecake-preview.png" alt="OneCake dashboard — AI agent traffic analytics"></a>
 
-🍰 **[Live Demo OneCake](https://cryptomoon89.github.io/onecake/)** &nbsp;·&nbsp; 🏢 **[Live Demo Ruang Kerja](https://cryptomoon89.github.io/ruang-kerja/)**
+A dashboard that separates **human traffic from AI-agent traffic** across YouTube, Instagram, TikTok, Telegram, WhatsApp and more — with session replays, agent names (Claude in Chrome, ChatGPT, Muse), 6 themes and charts you can recolor.
 
-[![Animated-bunglon](https://github-readme-stats.vercel.app/api/pin/?username=cryptomoon89&repo=Animated-bunglon&theme=radical&hide_border=true)](https://github.com/cryptomoon89/Animated-bunglon)
-[![lavendoza](https://github-readme-stats.vercel.app/api/pin/?username=cryptomoon89&repo=lavendoza&theme=radical&hide_border=true)](https://github.com/cryptomoon89/lavendoza)
+![Live Demo](https://img.shields.io/badge/●_Live_Demo-22c55e?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white)
 
-[![crypto-crowdfounding-base-sepolia](https://github-readme-stats.vercel.app/api/pin/?username=cryptomoon89&repo=crypto-crowdfounding-base-sepolia&theme=radical&hide_border=true)](https://github.com/cryptomoon89/crypto-crowdfounding-base-sepolia)
-[![TEADEX](https://github-readme-stats.vercel.app/api/pin/?username=cryptomoon89&repo=TEADEX&theme=radical&hide_border=true)](https://github.com/cryptomoon89/TEADEX)
+**[▶ Live Demo](https://cryptomoon89.github.io/onecake/)** &nbsp;·&nbsp; **[💻 Repo](https://github.com/cryptomoon89/onecake)**
 
-</div>
+### 🏢 Ruang Kerja — Shared Online Office
 
-- 🍰 **OneCake** — A dashboard that separates human traffic from AI-agent traffic across YouTube, Instagram, TikTok, Telegram, WhatsApp and more, with 6 themes and charts you can recolor. → [Live Demo](https://cryptomoon89.github.io/onecake/)
-- 🏢 **Ruang Kerja** — A shared online office room where people can meet, share files and work together, with Moly as the hub. → [Live Demo](https://cryptomoon89.github.io/ruang-kerja/)
-- 🦎 **Animated-bunglon** — A JavaScript animation experiment starring a chameleon.
-- 💜 **lavendoza** — A TypeScript build and one of my most-starred repos.
-- 🤝 **crypto-crowdfounding-base-sepolia** — A crowdfunding dApp on the Base Sepolia testnet: back a project on-chain and follow the campaign.
-- 🔄 **TEADEX** — A decentralized exchange experiment — trading on EVM without a middleman.
+<a href="https://cryptomoon89.github.io/ruang-kerja/"><img src="IMG/ruang-kerja-preview.png" alt="Ruang Kerja — shared online office room"></a>
+
+A shared online office room where people can meet, share files and work together live — with Moly as the hub in the middle of the room.
+
+![Live Demo](https://img.shields.io/badge/●_Live_Demo-22c55e?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white)
+
+**[▶ Live Demo](https://cryptomoon89.github.io/ruang-kerja/)** &nbsp;·&nbsp; **[💻 Repo](https://github.com/cryptomoon89/ruang-kerja)**
+
+### More projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [🦎 **Animated-bunglon**](https://github.com/cryptomoon89/Animated-bunglon) | A JavaScript animation experiment starring a chameleon | JavaScript |
+| [💜 **lavendoza**](https://github.com/cryptomoon89/lavendoza) | A TypeScript build — one of my most-starred repos | TypeScript |
+| [🤝 **crypto-crowdfounding-base-sepolia**](https://github.com/cryptomoon89/crypto-crowdfounding-base-sepolia) | A crowdfunding dApp on the Base Sepolia testnet: back a project on-chain and follow the campaign | TypeScript · Base |
+| [🔄 **TEADEX**](https://github.com/cryptomoon89/TEADEX) | A decentralized exchange experiment — trading on EVM without a middleman | TypeScript · EVM |
 
 ## 📈 GitHub Stats
 
