@@ -1,14 +1,8 @@
-# Hi, I'm OnadioETH 👋
+<div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF88&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+OnadioETH;Junior+Open+Source+Developer;Building+on+Base+%26+EVM;Learning+in+public+from+Jakarta)](https://git.io/typing-svg)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=OnadioETH&fontSize=60&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Web3%20%7C%20AI%20Analytics%20%7C%20Animation&descSize=20&descAlignY=60)
 
-![Visitor Count](https://komarev.com/ghpvc/?username=cryptomoon89&color=0e75b6&style=flat)
-
-## About Me
-
-Junior open-source developer based in Jakarta, learning in public. I build Web3 projects on Base, Optimism and EVM — DEX experiments, crowdfunding and wallets — and I'm now exploring AI agent traffic analytics.
-
-## Connect With Me
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F472B6&center=true&vCenter=true&width=600&lines=Building+Web3+on+Base+%26+EVM;Shipping+AI+analytics+for+social+media;Creating+animated+Shorts+from+Jakarta)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dannie/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cryptomoon355@gmail.com)
@@ -16,38 +10,81 @@ Junior open-source developer based in Jakarta, learning in public. I build Web3 
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/dannie/)
 [![Instagram](https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/Dannie_myname/)
 
+![Visitor Count](https://komarev.com/ghpvc/?username=cryptomoon89&color=0e75b6&style=flat)
+
+</div>
+
+## 🚀 About Me
+
+- 🔗 **Web3 builder** on Base, Optimism & EVM — DEX experiments, crowdfunding dApps and wallet tooling, tested hands-on across Base Sepolia and Optimism testnets
+- 🍰 **Built OneCake** — a dashboard that tells you whether your social media traffic comes from humans or AI agents
+- 🎬 **Also creating Stickmanmatcha** — an Indonesian animated Shorts series about inventions, made in my AnimoraLab studio
+- 📍 **Based in Jakarta** — active in crypto as an airdrop hunter and testnet participant, posting as [@mikhamoon12](https://x.com/mikhamoon12) on X
+
+**Web3 · AI analytics · Animation — three lanes, one builder.**
+
+<div align="center">
+
 ## 🛠 Tech Stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Tech](https://skillicons.dev/icons?i=ts,js,py,html&theme=dark)
+
 ![Base](https://img.shields.io/badge/Base-0052FF?style=for-the-badge&logo=coinbase&logoColor=white)
 ![Optimism](https://img.shields.io/badge/Optimism-FF0420?style=for-the-badge&logo=optimism&logoColor=white)
 ![Ethereum](https://img.shields.io/badge/Ethereum-627EEA?style=for-the-badge&logo=ethereum&logoColor=white)
 ![Solana](https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white)
 
+</div>
+
 ## 📌 Featured Projects
 
-| Project | Description | Links |
-| --- | --- | --- |
-| **OneCake** | AI agent traffic analytics dashboard for social media (YouTube, IG, TikTok, Telegram, WhatsApp & more) — demo with 6 themes and customizable charts. | [Repo](https://github.com/cryptomoon89/onecake) · [Live Demo](https://cryptomoon89.github.io/onecake/) |
-| **Ruang Kerja** | Shared online office room — a place to meet, share files and work together. | [Repo](https://github.com/cryptomoon89/ruang-kerja) · [Live Demo](https://cryptomoon89.github.io/ruang-kerja/) |
-| **Animated-bunglon** | JavaScript animation project. | [Repo](https://github.com/cryptomoon89/Animated-bunglon) |
-| **lavendoza** | TypeScript project. | [Repo](https://github.com/cryptomoon89/lavendoza) |
-| **crypto-crowdfounding-base-sepolia** | Crowdfunding dApp on Base Sepolia testnet. | [Repo](https://github.com/cryptomoon89/crypto-crowdfounding-base-sepolia) |
-| **TEADEX** | Decentralized exchange experiment. | [Repo](https://github.com/cryptomoon89/TEADEX) |
+<div align="center">
+
+[![OneCake](https://github-readme-stats.vercel.app/api/pin/?username=cryptomoon89&repo=onecake&theme=radical&hide_border=true)](https://github.com/cryptomoon89/onecake)
+[![Ruang Kerja](https://github-readme-stats.vercel.app/api/pin/?username=cryptomoon89&repo=ruang-kerja&theme=radical&hide_border=true)](https://github.com/cryptomoon89/ruang-kerja)
+
+🍰 **[Live Demo OneCake](https://cryptomoon89.github.io/onecake/)** &nbsp;·&nbsp; 🏢 **[Live Demo Ruang Kerja](https://cryptomoon89.github.io/ruang-kerja/)**
+
+[![Animated-bunglon](https://github-readme-stats.vercel.app/api/pin/?username=cryptomoon89&repo=Animated-bunglon&theme=radical&hide_border=true)](https://github.com/cryptomoon89/Animated-bunglon)
+[![lavendoza](https://github-readme-stats.vercel.app/api/pin/?username=cryptomoon89&repo=lavendoza&theme=radical&hide_border=true)](https://github.com/cryptomoon89/lavendoza)
+
+[![crypto-crowdfounding-base-sepolia](https://github-readme-stats.vercel.app/api/pin/?username=cryptomoon89&repo=crypto-crowdfounding-base-sepolia&theme=radical&hide_border=true)](https://github.com/cryptomoon89/crypto-crowdfounding-base-sepolia)
+[![TEADEX](https://github-readme-stats.vercel.app/api/pin/?username=cryptomoon89&repo=TEADEX&theme=radical&hide_border=true)](https://github.com/cryptomoon89/TEADEX)
+
+</div>
+
+- 🍰 **OneCake** — A dashboard that separates human traffic from AI-agent traffic across YouTube, Instagram, TikTok, Telegram, WhatsApp and more, with 6 themes and charts you can recolor. → [Live Demo](https://cryptomoon89.github.io/onecake/)
+- 🏢 **Ruang Kerja** — A shared online office room where people can meet, share files and work together, with Moly as the hub. → [Live Demo](https://cryptomoon89.github.io/ruang-kerja/)
+- 🦎 **Animated-bunglon** — A JavaScript animation experiment starring a chameleon.
+- 💜 **lavendoza** — A TypeScript build and one of my most-starred repos.
+- 🤝 **crypto-crowdfounding-base-sepolia** — A crowdfunding dApp on the Base Sepolia testnet: back a project on-chain and follow the campaign.
+- 🔄 **TEADEX** — A decentralized exchange experiment — trading on EVM without a middleman.
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cryptomoon89&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cryptomoon89&layout=compact&theme=dark&hide_border=true)
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cryptomoon89&show_icons=true&theme=radical&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cryptomoon89&layout=compact&theme=radical&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=cryptomoon89&theme=radical&hide_border=true)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=cryptomoon89&theme=react-dark&hide_border=true)
+
+</div>
 
 ## 🌱 Currently
 
-- Building the **OneCake** demo and exploring AI agent traffic
-- Learning in public, one project at a time
+- 🔨 Shipping the **OneCake** demo — mapping where AI agents get stuck on social media, from bio links to checkouts and wa.me jumps
+- 🧪 Running Web3 experiments on Base — DEX, crowdfunding and wallet tooling
+- 🎬 Creating new **Stickmanmatcha** animated Shorts in AnimoraLab
+
+<div align="center">
 
 ---
 
-If you like what I'm building, give a ⭐ to the repos above — it really helps!
+⭐ **If a project here helps you, star it — it really helps an independent builder!**
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)
+
+</div>
