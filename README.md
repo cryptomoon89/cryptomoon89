@@ -80,12 +80,9 @@ A shared online office room where people can meet, share files and work together
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cryptomoon89&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cryptomoon89&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Stats](IMG/github-stats-static.png)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=cryptomoon89&theme=tokyonight&hide_border=true)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=cryptomoon89&theme=react-dark&hide_border=true)
 
 </div>
 
