@@ -1,8 +1,8 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=OnadioETH&fontSize=60&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Web3%20%7C%20AI%20Analytics%20%7C%20Animation&descSize=20&descAlignY=60)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=1F6FEB&height=200&section=header&text=OnadioETH&fontSize=60&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Web3%20%7C%20AI%20Analytics%20%7C%20Animation&descSize=20&descAlignY=60)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F472B6&center=true&vCenter=true&width=600&lines=Building+Web3+on+Base+%26+EVM;Shipping+AI+analytics+for+social+media;Creating+animated+Shorts+from+Jakarta)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+Web3+on+Base+%26+EVM;Shipping+AI+analytics+for+social+media;Creating+animated+Shorts+from+Jakarta)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dannie/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cryptomoon355@gmail.com)
@@ -14,12 +14,15 @@
 
 </div>
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🔗 **Web3 builder** on Base, Optimism & EVM — DEX experiments, crowdfunding dApps and wallet tooling, tested hands-on across Base Sepolia and Optimism testnets
-- 🍰 **Built OneCake** — a dashboard that tells you whether your social media traffic comes from humans or AI agents
-- 🎬 **Also creating Stickmanmatcha** — an Indonesian animated Shorts series about inventions, made in my AnimoraLab studio
-- 📍 **Based in Jakarta** — active in crypto as an airdrop hunter and testnet participant, posting as [@mikhamoon12](https://x.com/mikhamoon12) on X
+I build **Web3 tools and AI analytics on Base & EVM** — and animated Shorts in between.
+
+- 🔭 Currently building **[OneCake](https://github.com/cryptomoon89/onecake)** — a dashboard that tells you whether your social-media traffic comes from humans or AI agents
+- 🌱 Exploring how AI agents behave on social media — where they get stuck, from bio links to checkouts and wa.me jumps
+- 💬 Ask me about **Web3 on Base, DEX experiments, and testnet / airdrop hunting**
+- 🎬 Also creating **Stickmanmatcha** — an Indonesian animated Shorts series about inventions, made in my AnimoraLab studio
+- 📫 Reach me on **X: [@mikhamoon12](https://x.com/mikhamoon12)** — Jakarta, Indonesia
 
 **Web3 · AI analytics · Animation — three lanes, one builder.**
 
@@ -77,10 +80,10 @@ A shared online office room where people can meet, share files and work together
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cryptomoon89&show_icons=true&theme=radical&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cryptomoon89&layout=compact&theme=radical&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cryptomoon89&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cryptomoon89&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=cryptomoon89&theme=radical&hide_border=true)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=cryptomoon89&theme=tokyonight&hide_border=true)
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=cryptomoon89&theme=react-dark&hide_border=true)
 
@@ -98,6 +101,6 @@ A shared online office room where people can meet, share files and work together
 
 ⭐ **If a project here helps you, star it — it really helps an independent builder!**
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=1F6FEB&height=120&section=footer)
 
 </div>
